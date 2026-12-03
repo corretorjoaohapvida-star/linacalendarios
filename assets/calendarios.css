@@ -1,0 +1,216 @@
+/* Targeted additions to the approved Pack Mimos template. */
+.caixa-calendario .hero-upgrade-note{font-size:14px;line-height:1.6;color:#75475e;margin:15px auto 0;max-width:630px}
+.caixa-calendario .hero-mini-feature{margin-top:28px}
+.caixa-calendario .hero-mini-feature figure img{aspect-ratio:3/4;object-fit:cover}
+.caixa-calendario .hero-mini-feature figcaption{font-size:11px}
+.caixa-calendario .hero-kit-carousel .va-slide img{height:300px;object-fit:contain}
+.caixa-calendario .before-after-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1060px;margin:auto}
+.caixa-calendario .before-after-pair figure img{object-fit:contain;aspect-ratio:4/5;background:#fff}
+.caixa-calendario .before-after-pair figure span{font-size:11px}
+.caixa-calendario .calendar-highlight{background:#f8edf3;padding:52px 0}
+.calendar-family-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:960px;margin:30px auto}
+.calendar-family-grid figure{margin:0;padding:12px;background:#fff;border:1px solid #efd4e0;border-radius:22px}
+.calendar-family-grid img{width:100%;height:330px;object-fit:contain;display:block;border-radius:12px}
+.calendar-family-grid figcaption{text-align:center;font-size:17px;font-weight:700;color:#924769;padding:12px 0 5px}
+.caixa-calendario .inside-redesign .mimos-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+.caixa-calendario #veja-por-dentro .inside-redesign [hidden]{display:none}
+.caixa-calendario .inside-redesign .inside-finished img{max-height:500px;background:#fff}
+.caixa-calendario .inside-redesign .inside-detail>p{font-size:15px}
+.caixa-calendario .inside-redesign .inside-detail .inside-plan-note{font-size:13px}
+.calendar-catalog-group{margin-top:52px}
+.calendar-catalog-group .sec-head{margin-bottom:22px}
+.caixa-calendario .calendar-catalog-group h2{font-size:27px}
+.caixa-calendario .catalog-carousel .va-slide img{object-fit:contain;background:#fff;aspect-ratio:4/5}
+.caixa-calendario .catalog-carousel .va-slide{position:relative}
+.caixa-calendario .catalog-carousel .hero-piece-label{min-height:40px;font-size:12px;display:flex;align-items:center;justify-content:center;background:#fff;color:#7d3a59;line-height:1.4;white-space:normal;padding:8px}
+.caixa-calendario .tutorial-section{background:#f5e7f0;padding:60px 0}
+.tutorial-layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:50px;align-items:center;max-width:900px;margin:32px auto 0}
+.tutorial-player{position:relative;aspect-ratio:9/16;width:100%;background:#321f2b;border-radius:23px;overflow:hidden;box-shadow:0 18px 48px #66304c25;isolation:isolate}
+.tutorial-player video{display:block;width:100%;height:100%;object-fit:contain;background:#281e23}
+.tutorial-player video::cue{font-size:15px;background:#251220bf;color:#fff}
+.tutorial-start{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:13px;padding:24px;border:0;border-radius:inherit;background:linear-gradient(#341a2838,#28151c84);color:#fff;text-align:center;cursor:pointer;font-family:inherit}
+.tutorial-start strong{font-size:22px;line-height:1.2;max-width:210px;text-shadow:0 2px 10px #34122e}
+.tutorial-start>span:not(.play-disc){font-size:14px;line-height:1.5}
+.tutorial-start small{padding:7px 12px;border:1px solid #ffffff70;border-radius:20px;font-size:12px}
+.play-disc{display:flex;align-items:center;justify-content:center;width:78px;height:78px;padding-left:5px;background:#c44480;color:#fff;border:2px solid #ffffffb8;border-radius:50%;font-size:31px;box-shadow:0 7px 26px #34152975}
+.tutorial-controls{position:absolute;bottom:5px;left:0;right:0;display:flex;align-items:center;gap:9px;background:linear-gradient(transparent,#170c14de);color:#fff;padding:30px 10px 10px;z-index:2}
+.tutorial-controls button{font:inherit;font-size:12px;font-weight:700;border:0;background:#ffffff1a;color:#fff;min-height:36px;min-width:34px;padding:6px;border-radius:7px;cursor:pointer}
+.tutorial-controls button:first-child{font-size:17px}
+.tutorial-controls span{font-size:11px;margin-right:auto;white-space:nowrap}
+.tutorial-progress{position:absolute;bottom:0;left:0;right:0;width:100%;height:5px;appearance:none;border:0;background:#ffffff35;z-index:3}
+.tutorial-progress::-webkit-progress-bar{background:#ffffff35}.tutorial-progress::-webkit-progress-value{background:#f0afce}.tutorial-progress::-moz-progress-bar{background:#f0afce}
+.tutorial-unlock{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:26px 18px;background:linear-gradient(155deg,#401b33f5,#793356f7);text-align:center;color:#fff;z-index:4}
+.tutorial-unlock .unlock-mark{font-size:42px;line-height:1;color:#ffd4e6}
+.tutorial-unlock>strong{font-family:Georgia,serif;font-size:29px;line-height:1.15;color:#fff;max-width:250px}
+.tutorial-unlock p{font-size:15px;line-height:1.6;color:#f5dbe8;margin:0}
+.caixa-calendario .tutorial-unlock .cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:62px;padding:15px 10px;font-size:12px;line-height:1.4;background:#fff;color:#8d305e;box-shadow:0 7px 22px #28122130}
+.tutorial-unlock>button{font:inherit;font-size:12px;line-height:1.5;background:none;border:0;border-bottom:1px solid #e8bbd0;color:#f2c7dc;padding:5px;cursor:pointer}
+.tutorial-copy h3{font-family:Georgia,serif;font-size:32px;line-height:1.2;color:#4a2e40;margin:14px 0 20px;letter-spacing:-.6px}
+.tutorial-copy>p{font-size:16px;line-height:1.75;color:#705265;margin:0 0 20px}
+.tutorial-copy ul{padding:0;list-style:none;font-size:15px;line-height:1.65;color:#713e5b;margin:22px 0}
+.tutorial-copy li{padding:7px 0}
+.tutorial-copy .tutorial-plan-note{padding:17px 19px;background:#fff8fc;border:1px solid #e7c6d8;border-radius:15px;font-size:14px}
+.caixa-calendario .tutorial-copy .cta{font-size:12px;line-height:1.5;padding:18px 15px;min-height:58px;white-space:normal}
+.tutorial-copy .cta-wrap{text-align:left;margin-top:23px}
+.tutorial-copy .tutorial-status{font-size:12px;margin:12px 0 0;color:#753654}
+.tutorial-error{position:absolute;left:16px;right:16px;top:18px;z-index:6;background:#fff5fa;color:#5b2b45;border-radius:12px;padding:12px;font:13px/1.5 Arial,sans-serif}
+.tutorial-player [hidden]{display:none!important}
+.tutorial-player :focus-visible{outline:3px solid #f5cc72;outline-offset:-5px}
+.tutorial-player:fullscreen{border-radius:0;display:flex;justify-content:center;align-items:center;width:100%;aspect-ratio:auto;box-shadow:none;background:#1b0d18}
+.tutorial-player:fullscreen video{height:100vh;width:auto;max-width:100%;object-fit:contain}
+.caixa-calendario #renda-extra-calendarios .income-simple-list{max-width:730px}
+.caixa-calendario .offer .head h3{color:inherit}
+.caixa-calendario .offer .head p{font-size:11px}
+.caixa-calendario .offer .unidade{min-height:55px;line-height:1.5}
+.caixa-calendario #pack-completo{scroll-margin-top:24px}
+.caixa-calendario #pack-completo:target{outline:3px solid #c84985;outline-offset:6px}
+.caixa-calendario .mimos-account{font-size:14px}
+.caixa-calendario .catalog-nota{line-height:1.7}
+.thank-you{margin:0;background:#fff5fa;color:#57374a;font:16px/1.7 Arial,sans-serif;min-height:100vh;display:grid;place-items:center}
+.thank-you main{max-width:620px;margin:24px;padding:36px;background:#fff;border:1px solid #efccdd;border-radius:25px}
+.thank-you h1{font:700 34px/1.2 Georgia,serif;color:#7f2b54}
+.thank-you a{color:#9f346a;font-weight:700}
+@media(max-width:760px){
+ .caixa-calendario .hero-upgrade-note{font-size:13px;max-width:320px}
+ .caixa-calendario .hero-kit-carousel .va-slide img{height:230px}
+ .caixa-calendario .before-after-grid{grid-template-columns:1fr;max-width:430px;gap:20px}
+ .caixa-calendario .before-after-pair figure span{font-size:9px;line-height:1.4}
+ .caixa-calendario .calendar-highlight{padding:40px 0}
+ .calendar-family-grid{gap:7px;margin:24px 0}
+ .calendar-family-grid figure{padding:5px;border-radius:12px}
+ .calendar-family-grid img{height:150px;border-radius:8px}
+ .calendar-family-grid figcaption{font-size:12px;padding:8px 0 4px}
+ .caixa-calendario .inside-redesign .mimos-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .caixa-calendario .inside-redesign .mimos-tabs button:last-child{grid-column:1/-1}
+ .caixa-calendario .inside-redesign .inside-detail>p{font-size:14px}
+ .caixa-calendario .inside-redesign .inside-detail .inside-plan-note{font-size:12px}
+ .caixa-calendario .tutorial-section{padding:42px 0}
+ .tutorial-layout{grid-template-columns:1fr;gap:28px;margin-top:25px}
+ .tutorial-player{max-width:290px;margin:auto;border-radius:20px}
+ .tutorial-copy{max-width:440px;margin:auto;text-align:center}
+ .tutorial-copy h3{font-size:27px;margin:11px 0 16px}
+ .tutorial-copy>p{font-size:15px;line-height:1.7}
+ .tutorial-copy ul{text-align:left;font-size:14px;margin:18px auto;display:table}
+ .tutorial-copy .tutorial-plan-note{font-size:13px;padding:16px}
+ .tutorial-copy .cta-wrap{text-align:center}
+ .caixa-calendario .tutorial-copy .cta{width:100%;font-size:11px}
+ .caixa-calendario .calendar-catalog-group h2{font-size:24px}
+ .calendar-catalog-group{margin-top:36px}
+ .caixa-calendario .offer .head p{font-size:9px;padding:0 4px}
+ .caixa-calendario #oferta .offers>.offer>.head{height:155px;min-height:155px;flex-basis:155px}
+ .caixa-calendario .offer li{font-size:12px;line-height:1.5}
+ .caixa-calendario .offer .unidade{font-size:11px;min-height:68px}
+ .caixa-calendario .offer .cta{min-height:88px}
+ .caixa-calendario .mimos-account{font-size:12px;line-height:1.7}
+ .caixa-calendario .catalog-nota{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.caixa-calendario *{scroll-behavior:auto!important}}
+
+.caixa-calendario .offer .excluded-item{color:#8c7180}.excluded-mark{font-size:17px;font-weight:700;line-height:1.2;width:16px;min-width:16px;display:inline-block;color:#a16a7f}
+
+/* Refined presentation: the complete pack leads, with a consistent product mosaic. */
+.caixa-calendario .hero-upgrade-note a{color:inherit;text-decoration:underline;text-decoration-color:#d8a2bc;text-underline-offset:4px}
+.hero-pack-presentation{max-width:1000px;margin:38px auto 30px;padding:28px;border:1px solid #ead1dd;border-radius:28px;background:#fffafbe8;text-align:center}
+.pack-presentation-intro{max-width:660px;margin:0 auto 24px}
+.caixa-calendario .pack-presentation-intro h2{font-size:30px;line-height:1.2;letter-spacing:-.6px;color:#4d3144;margin:12px 0 0}
+.hero-collection-mosaic{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;max-width:840px;margin:auto}
+.hero-collection-mosaic figure{grid-column:span 2;min-width:0;margin:0;background:#fff;border:1px solid #eddde5;border-radius:18px;padding:12px;overflow:hidden}
+.hero-collection-mosaic .mosaic-extra{grid-column:span 3;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:14px;padding:14px}
+.hero-collection-mosaic img{display:block;width:100%;height:240px;object-fit:contain;border-radius:10px}
+.hero-collection-mosaic .mosaic-extra img{height:205px}
+.hero-collection-mosaic .mosaic-box img{object-fit:cover;object-position:center 45%}
+.hero-collection-mosaic figcaption{display:flex;flex-direction:column;gap:5px;padding:12px 4px 4px;color:#623c52}
+.hero-collection-mosaic figcaption strong{font-size:18px;line-height:1.3}
+.hero-collection-mosaic figcaption span{font-size:12px;line-height:1.5;color:#826576}
+.hero-collection-mosaic .mosaic-candy{background:#fffdf8}.hero-collection-mosaic .mosaic-rosa{background:#fff5fa}.hero-collection-mosaic .mosaic-cinza{background:#f7f7f9}
+.caixa-calendario .hero-pack-included{font-size:14px;line-height:1.65;margin:22px auto 0;color:#76465f}
+.collection-family-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1080px;margin:30px auto 22px}
+.collection-family-card{padding:17px;border:1px solid #e8d4df;background:#fff;border-radius:22px;text-align:left;min-width:0}
+.collection-family-card figure{margin:0 0 18px;padding:9px;border-radius:14px;background:#fff9f5}
+.collection-family-card.family-rosa figure{background:#fff2f8}.collection-family-card.family-cinza figure{background:#f1f2f4}
+.collection-family-card img{display:block;width:100%;height:280px;object-fit:contain}
+.family-name{font-size:12px;font-weight:800;color:#a04370;letter-spacing:1px;text-transform:uppercase}
+.family-card-copy h3{font-size:21px;line-height:1.25;color:#4d3444;margin:10px 0 12px}
+.family-card-copy p{font-size:14px;line-height:1.7;color:#755a6a;margin:0 0 16px}
+.family-formats{display:flex;gap:6px;flex-wrap:wrap}.family-formats span{padding:5px 9px;border:1px solid #ead7e1;border-radius:8px;color:#87506d;background:#fff9fc;font-size:11px;font-weight:700}
+.family-complete-note{max-width:730px;margin:22px auto;font-size:14px;line-height:1.7;color:#79546a;text-align:center}
+@media(max-width:760px){
+ .caixa-calendario .hero h1{font-size:28px}.caixa-calendario .hero .sub2{font-size:15px;line-height:1.6}
+ .caixa-calendario .hero-quick-benefits li{font-size:11px}
+ .hero-pack-presentation{padding:17px 10px 19px;margin:28px auto 24px;border-radius:23px}
+ .pack-presentation-intro{padding:0 5px;margin-bottom:18px}
+ .caixa-calendario .pack-presentation-intro h2{font-size:24px;line-height:1.2;margin-top:10px}
+ .hero-collection-mosaic{gap:7px}
+ .hero-collection-mosaic figure{padding:5px;border-radius:12px}
+ .hero-collection-mosaic img{height:120px;border-radius:7px}
+ .hero-collection-mosaic figcaption{gap:3px;padding:9px 2px 5px}
+ .hero-collection-mosaic figcaption strong{font-size:13px}
+ .hero-collection-mosaic figcaption span{font-size:9px;line-height:1.4}
+ .hero-collection-mosaic .mosaic-extra{display:block;padding:6px}
+ .hero-collection-mosaic .mosaic-extra img{height:160px}
+ .hero-collection-mosaic .mosaic-extra figcaption{padding:10px 3px 5px}
+ .caixa-calendario .hero-pack-included{font-size:12px;line-height:1.7;margin:17px 8px 0}
+ .collection-family-cards{grid-template-columns:1fr;gap:13px;max-width:440px;margin:24px auto 18px}
+ .collection-family-card{display:grid;grid-template-columns:.9fr 1.1fr;gap:13px;padding:12px;border-radius:18px;align-items:center}
+ .collection-family-card figure{margin:0;padding:5px}.collection-family-card img{height:170px}
+ .family-name{font-size:10px;letter-spacing:.5px}.family-card-copy h3{font-size:18px;margin:7px 0 9px}
+ .family-card-copy p{font-size:12px;line-height:1.6;margin-bottom:11px}.family-formats{gap:4px}.family-formats span{font-size:9px;padding:4px 6px}
+ .family-complete-note{font-size:13px;line-height:1.7}
+}
+
+/* Simplified opening and larger artwork-to-product examples. */
+.caixa-calendario .hero>.wrap{padding-top:12px}
+.caixa-calendario .hero h1{max-width:900px;text-align:center;font-size:clamp(34px,4.5vw,58px);line-height:1.12;letter-spacing:-1.2px;margin:0 auto 23px}
+.caixa-calendario .hero .sub2{max-width:710px;font-size:17px;line-height:1.65;text-align:center;margin:0 auto 22px}
+.caixa-calendario .hero-quick-benefits{max-width:740px;margin:0 auto 22px;gap:10px}
+.caixa-calendario .hero-quick-benefits li{padding:15px 14px;font-size:13px;line-height:1.45}
+.hero-offer-line{display:flex;gap:8px;justify-content:center;align-items:baseline;flex-wrap:wrap;font-size:16px;line-height:1.5;margin:14px auto 16px;color:#684258}
+.hero-offer-line strong{font-size:28px;font-weight:800;color:#ae2f6c;white-space:nowrap}.hero-offer-line span{font-size:12px;color:#866777;margin-left:5px}
+.caixa-calendario .hero .cta-wrap{margin-top:0;margin-bottom:23px}
+.caixa-calendario .hero-gallery-v7{margin-top:28px;margin-bottom:0}
+.caixa-calendario .hero-kit-carousel .va-slide img{height:310px;aspect-ratio:4/5;object-fit:cover;background:#fff}
+.caixa-calendario .hero-visual-note{font-size:12px;line-height:1.6;color:#806272;text-align:center;margin:18px auto 0}
+.caixa-calendario #do-modelo-a-peca .before-after-grid{grid-template-columns:repeat(2,minmax(0,1fr));max-width:1120px;gap:22px}
+.caixa-calendario #do-modelo-a-peca .before-after-card{padding:18px;border:1px solid #ead7e1;border-radius:22px;background:#fff}
+.caixa-calendario #do-modelo-a-peca .before-after-card h3{font-size:19px;line-height:1.3;margin:0 0 17px;text-align:center}
+.caixa-calendario #do-modelo-a-peca .before-after-pair{display:grid;grid-template-columns:.72fr 1.28fr;align-items:center;gap:12px}
+.caixa-calendario #do-modelo-a-peca .before-after-pair figure{min-width:0;margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.caixa-calendario #do-modelo-a-peca .before-after-pair span{font-size:10px;line-height:1.5;display:block;margin:0 0 8px;color:#99627e;letter-spacing:.6px;text-align:center}
+.caixa-calendario #do-modelo-a-peca .before-after-pair img{display:block;width:100%;height:300px;max-height:none;aspect-ratio:auto;object-fit:contain;border-radius:12px;background:#fff}
+.caixa-calendario #do-modelo-a-peca .before-after-pair .finished-product img{object-fit:cover;background:#fff3f8}
+.caixa-calendario #do-modelo-a-peca .before-after-pair .artwork-sample{border:0;background:#fff9fc;border-radius:12px;padding:8px}
+.caixa-calendario #do-modelo-a-peca .before-after-pair .artwork-sample img{height:200px;border-radius:0;background:#fff9fc}
+.piece-plan-caption{margin:13px 0 0;text-align:center;font-size:11px;line-height:1.5;color:#8e5b76}
+.caixa-calendario #veja-por-dentro{background:#fff8fc}
+@media(max-width:760px){
+ .caixa-calendario .hero>.wrap{padding-top:0}
+ .caixa-calendario .hero h1{font-size:32px;line-height:1.14;letter-spacing:-.8px;margin:0 auto 20px}
+ .caixa-calendario .hero .sub2{font-size:16px;line-height:1.6;margin-bottom:19px}
+ .caixa-calendario .hero-quick-benefits{gap:7px;margin-bottom:16px}
+ .caixa-calendario .hero-quick-benefits li{font-size:11px;padding:13px 8px;line-height:1.5}
+ .hero-offer-line{margin:9px auto 15px;gap:5px;font-size:14px;max-width:300px}.hero-offer-line strong{font-size:25px}.hero-offer-line span{font-size:10px;margin-left:2px}
+ .caixa-calendario .hero .cta{font-size:12px;padding:16px 12px;min-height:54px}
+ .caixa-calendario .hero-gallery-v7{margin-top:25px}.caixa-calendario .hero-kit-carousel .va-slide img{height:230px}
+ .caixa-calendario .hero-visual-note{font-size:11px;margin:14px 5px 0}
+ .caixa-calendario #do-modelo-a-peca .before-after-grid{grid-template-columns:1fr;gap:16px;max-width:440px}
+ .caixa-calendario #do-modelo-a-peca .before-after-card{padding:13px;border-radius:18px}
+ .caixa-calendario #do-modelo-a-peca .before-after-card h3{font-size:18px;margin-bottom:14px}
+ .caixa-calendario #do-modelo-a-peca .before-after-pair{grid-template-columns:.65fr 1.35fr;gap:8px}
+ .caixa-calendario #do-modelo-a-peca .before-after-pair img{height:255px;border-radius:10px}
+ .caixa-calendario #do-modelo-a-peca .before-after-pair span{font-size:8px;letter-spacing:.25px;margin-bottom:7px}
+ .caixa-calendario #do-modelo-a-peca .before-after-pair .artwork-sample{padding:5px}
+ .caixa-calendario #do-modelo-a-peca .before-after-pair .artwork-sample img{height:150px}
+ .piece-plan-caption{font-size:10px;margin-top:11px}
+}
+
+/* Direct file-led copy and accurate starting-price scope. */
+.hero-plan-scope{font-size:13px;line-height:1.65;max-width:530px;margin:-5px auto 18px;text-align:center;color:#785366}
+.caixa-calendario .hero h1{font-size:clamp(32px,4vw,52px);max-width:1050px}
+@media(max-width:760px){.caixa-calendario .hero h1{font-size:30px;line-height:1.14;letter-spacing:-.6px}.hero-plan-scope{font-size:12px;line-height:1.6;margin:-5px auto 17px;max-width:310px}.caixa-calendario .hero-offer-line{margin-bottom:12px}}
+
+/* The entry combo has its own product highlight before the carousel. */
+.caixa-calendario .hero-combo-feature{margin:30px auto 27px}
+.caixa-calendario .hero-combo-feature .hero-mini-copy h2{font-size:29px}
+.caixa-calendario .hero-combo-feature .hero-mini-copy>p{font-size:15px;line-height:1.7}
+.caixa-calendario .hero-combo-feature .hero-mini-copy .mini-plan-note{font-size:13px}
+@media(max-width:760px){.caixa-calendario .hero-combo-feature .hero-mini-copy h2{font-size:24px;max-width:300px}.caixa-calendario .hero-combo-feature .hero-mini-copy>p{font-size:14px}.caixa-calendario .hero-combo-feature figure{max-width:270px}.caixa-calendario .hero-combo-feature figure img{aspect-ratio:auto;object-fit:contain}.caixa-calendario .hero-combo-feature .hero-mini-copy .mini-plan-note{font-size:12px}}
