@@ -49,6 +49,49 @@
 
 .mini-video-play:focus-visible { outline: 3px solid #491d36; outline-offset: 3px; }
 
+.mini-video-end {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 16px;
+  background: linear-gradient(165deg, #442339f7, #702c54f5);
+  color: #fff4f9;
+  text-align: center;
+}
+
+.mini-video-end[hidden] { display: none; }
+.mini-video-end p { margin: 0; }
+.mini-video-end-label { font-size: 12px; }
+.mini-video-end-title { font-size: clamp(18px, 4vw, 25px); font-weight: 800; line-height: 1.2; }
+
+.caixa-calendario .mini-video-end .cta {
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 8px;
+  font-size: 11px;
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.mini-video-replay {
+  border: 0;
+  padding: 6px;
+  background: transparent;
+  color: #fff4f9;
+  font: inherit;
+  font-size: 12px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.mini-video-end :focus-visible { outline: 2px solid #ffd687; outline-offset: 3px; }
+.mini-offer-video strong { color: #79345b; }
+
 .mini-demo-copy h2, .mini-bonus h2 {
   margin: 9px 0 10px;
   color: #493043;
