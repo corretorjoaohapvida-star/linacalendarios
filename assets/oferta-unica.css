@@ -1,0 +1,135 @@
+.caixa-calendario .hero h1 {
+  max-width: 930px;
+  font-size: clamp(30px, 4.6vw, 52px);
+  line-height: 1.13;
+}
+
+.mini-hero-demo, .mini-bonus {
+  display: grid;
+  grid-template-columns: minmax(0, 280px) minmax(0, 1fr);
+  align-items: center;
+  gap: 30px;
+  max-width: 790px;
+  margin: 30px auto 0;
+  padding: 22px;
+  border: 1px solid #ead1dd;
+  border-radius: 24px;
+  background: #fff9fce8;
+  text-align: left;
+}
+
+.mini-video-frame { position: relative; }
+
+.mini-video-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 9 / 16;
+  border-radius: 16px;
+  background: #392633;
+}
+
+.mini-video-play {
+  position: absolute;
+  top: 36%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid #fff;
+  border-radius: 999px;
+  padding: 12px 16px;
+  background: #fff8fc;
+  color: #72254f;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 5px 18px #28172155;
+}
+
+.mini-video-play:focus-visible { outline: 3px solid #491d36; outline-offset: 3px; }
+
+.mini-demo-copy h2, .mini-bonus h2 {
+  margin: 9px 0 10px;
+  color: #493043;
+  font-size: clamp(23px, 3vw, 32px);
+  line-height: 1.2;
+}
+
+.mini-demo-copy p, .mini-bonus p {
+  margin: 0 0 12px;
+  color: #66495b;
+  line-height: 1.6;
+}
+
+.mini-demo-copy figure, .mini-bonus figure, .mini-cover-grid figure { margin: 0; }
+
+.mini-demo-copy img, .mini-bonus img, .mini-cover-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.mini-demo-copy img { max-width: 300px; }
+
+.mini-cover-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 1000px;
+  margin: 26px auto;
+}
+
+.mini-cover-grid figure {
+  min-width: 0;
+  padding: 8px;
+  border: 1px solid #ebd4e0;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.mini-cover-grid img { aspect-ratio: 4 / 5; object-fit: cover; }
+
+.mini-cover-grid figcaption {
+  padding: 8px 2px 4px;
+  color: #624055;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.mini-parts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 580px; }
+.mini-parts-grid img { aspect-ratio: 1; object-fit: contain; background: #fff9fc; }
+.mini-bonus img { max-height: 330px; object-fit: contain; }
+
+.caixa-calendario #oferta .offers.mini-single-offer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 460px;
+  margin: 24px auto 0;
+}
+
+.caixa-calendario #oferta .mini-single-offer > .offer > .head {
+  height: auto;
+  min-height: 0;
+  flex-basis: auto;
+  padding: 18px 14px;
+}
+
+.mini-single-offer .offer-product-mockup { margin: 0 auto; width: min(100%, 250px); }
+.caixa-calendario .mini-single-offer .offer .body { padding: 18px; }
+.caixa-calendario .mini-single-offer .offer li { font-size: 14px; line-height: 1.45; }
+.caixa-calendario .mini-single-offer .offer .price-big { margin: 8px 0; }
+.caixa-calendario .mini-single-offer .offer .cta { min-height: 54px; font-size: 13px; }
+.mini-single-offer .catalog-nota { margin: 12px 0 0; text-align: center; }
+
+@media (max-width: 760px) {
+  .mini-hero-demo, .mini-bonus { grid-template-columns: minmax(0, 1fr); padding: 15px; gap: 17px; }
+  .mini-hero-demo .mini-demo-copy, .mini-bonus { text-align: center; }
+  .mini-video-frame { width: min(100%, 235px); margin: auto; }
+  .mini-demo-copy img { display: none; }
+  .mini-cover-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .mini-cover-grid figcaption { font-size: 11px; }
+}
